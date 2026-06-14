@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmoothMotion v3.0 | El Plugin Definitivo para After Effects</title>
+  <meta name="description" content="Prueba en vivo SmoothMotion v3.0. Controla curvas Bezier, herramientas de composición y efectos avanzados para After Effects — directamente desde tu navegador.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="glass-header" id="main-header">
+    <div class="container header-container">
+      <div class="logo">
+        <span class="logo-smooth">Smooth</span><span class="logo-motion">Motion</span>
+        <span class="logo-badge">v3.0</span>
+      </div>
+      <nav>
+        <a href="#demo">Demo en Vivo</a>
+        <a href="#modules">Módulos</a>
+      </nav>
+      <a href="#cta" class="btn btn-primary">Obtener Ahora</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
+    <div class="container hero-container">
+      <div class="hero-content reveal">
+        <div class="hero-tag">Plugin para After Effects</div>
+        <h1 class="hero-title">El Flujo de Trabajo <br><span class="text-gradient">Perfecto en After Effects</span></h1>
+        <p class="hero-subtitle">Seis potentes módulos integrados en una sola extensión. Pruébalos ahora mismo, directamente en esta página.</p>
+        <div class="hero-actions">
+          <a href="#demo" class="btn btn-primary btn-lg pulse">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:8px"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Probar en Vivo
+          </a>
+          <a href="#cta" class="btn btn-secondary btn-lg">Adquirir Plugin</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-plugin-panel glass-card">
+          <div class="plugin-nav">
+            <span class="plugin-nav-item active" data-hero-tab="curves">SmoothCurves</span>
+            <span class="plugin-nav-item" data-hero-tab="fx">SmoothFX</span>
+            <span class="plugin-nav-item" data-hero-tab="color">SmoothColor</span>
+          </div>
+          <div class="hero-tab-content" id="hero-tab-curves">
+            <canvas id="hero-canvas" width="340" height="200"></canvas>
+            <div class="hero-preview-track"><div id="hero-ball"></div></div>
+          </div>
+          <div class="hero-tab-content hidden" id="hero-tab-fx">
+            <div class="mini-fx-box">
+              <div id="hero-shake-box" class="shake-demo-target">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--ec-cyan)" stroke-width="1.5"><path d="M15 10l4.553-2.069A1 1 0 0121 8.87V15.13a1 1 0 01-1.447.899L15 14M3 8a2 2 0 012-2h10a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V8z"/></svg>
+                <span>Camera</span>
+              </div>
+              <div class="mini-fx-btns">
+                <button class="btn btn-primary" onclick="triggerHeroShake()">Camera Shake</button>
+                <button class="btn btn-secondary" onclick="triggerHeroWiggle()">Wiggle</button>
+              </div>
+            </div>
+          </div>
+          <div class="hero-tab-content hidden" id="hero-tab-color">
+            <div class="mini-color-box">
+              <div class="mini-swatches" id="hero-swatches"></div>
+              <div class="mini-preview" id="hero-color-preview" style="background:#3b82f6;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES CARDS -->
+  <section id="modules" class="features section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Una Herramienta, <span class="text-gradient">Seis Módulos</span></h2>
+        <p class="section-desc">Diseñado para cubrir cada aspecto de tu flujo de trabajo de motion graphics.</p>
+      </div>
+      <div class="modules-grid">
+
+        <div class="module-card glass-card reveal">
+          <div class="module-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--ec-blue-bright)" stroke-width="1.5"><path d="M3 17 C6 17 8 5 12 5 S18 17 21 17"/></svg>
+          </div>
+          <h3>SmoothCurves</h3>
+          <p>Editor avanzado de curvas Bezier, Ease, Speed y Bounce con presets de librería.</p>
+        </div>
+
+        <div class="module-card glass-card reveal">
+          <div class="module-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--ec-blue-bright)" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+          <h3>SmoothTools</h3>
+          <p>Scripts, renombrado en lote, limpieza de expresiones y precomposición inteligente.</p>
+        </div>
+
+        <div class="module-card glass-card reveal">
+          <div class="module-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--ec-blue-bright)" stroke-width="1.5"><rect x="2" y="3" width="20" height="4" rx="1"/><rect x="2" y="10" width="20" height="4" rx="1"/><rect x="2" y="17" width="20" height="4" rx="1"/></svg>
+          </div>
+          <h3>SmoothComp</h3>
+          <p>Organización inteligente. Filtra capas, nulos, formas y texto al instante.</p>
+        </div>
+
+        <div class="module-card glass-card reveal">
+          <div class="module-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--ec-blue-bright)" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          </div>
+          <h3>SmoothFX</h3>
+          <p>Camera Shake, Wiggle, Loops y Fades de entrada/salida en un solo clic.</p>
+        </div>
+
+        <div class="module-card glass-card reveal">
+          <div class="module-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--ec-blue-bright)" stroke-width="1.5"><circle cx="13.5" cy="6.5" r="2.5"/><circle cx="6.5" cy="12" r="2.5"/><circle cx="13.5" cy="17.5" r="2.5"/><circle cx="19" cy="12" r="2.5"/></svg>
+          </div>
+          <h3>SmoothColor</h3>
+          <p>Gestión de paletas integrada. Sólidos, rellenos y controladores globales al vuelo.</p>
+        </div>
+
+        <div class="module-card glass-card reveal">
+          <div class="module-icon">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--ec-blue-bright)" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          </div>
+          <h3>SmoothExport</h3>
+          <p>Optimiza tu proyecto y añade comps a la cola de render con plantillas.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE DEMO SECTION -->
+  <section id="demo" class="demo-section section-padding">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Demo <span class="text-gradient">Interactivo en Vivo</span></h2>
+        <p class="section-desc">Estos son los módulos del plugin funcionando. Sin trampas — pruébalos tú mismo.</p>
+      </div>
+
+      <div class="plugin-demo-wrapper glass-card reveal">
+
+        <!-- Plugin Tab Nav -->
+        <nav class="plugin-demo-nav" id="demo-nav">
+          <button class="demo-nav-btn active" data-module="curves">SmoothCurves</button>
+          <button class="demo-nav-btn" data-module="tools">SmoothTools</button>
+          <button class="demo-nav-btn" data-module="comp">SmoothComp</button>
+          <button class="demo-nav-btn" data-module="fx">SmoothFX</button>
+          <button class="demo-nav-btn" data-module="color">SmoothColor</button>
+        </nav>
+
+        <!-- ══ MODULE 1: SmoothCurves ══ -->
+        <div class="demo-module active" id="mod-curves">
+          <div class="curves-layout">
+            <div class="curves-left">
+              <div class="graph-mode-bar">
+                <label class="gm-btn active"><input type="radio" name="gMode" value="ease" checked> Ease</label>
+                <label class="gm-btn"><input type="radio" name="gMode" value="speed"> Speed</label>
+                <label class="gm-btn"><input type="radio" name="gMode" value="elastic"> Elastic</label>
+                <label class="gm-btn"><input type="radio" name="gMode" value="bounce"> Bounce</label>
+              </div>
+              <div class="canvas-wrapper" id="canvas-wrapper">
+                <div class="cp-handle" id="cp1"></div>
+                <div class="cp-handle" id="cp2"></div>
+                <canvas id="main-canvas"></canvas>
+              </div>
+              <div class="preview-track"><div id="preview-ball"></div><span>Preview</span></div>
+              <div class="bezier-display" id="bezier-display">0.42, 0.00, 0.58, 1.00</div>
+              <div class="curves-actions">
+                <button class="btn btn-secondary curves-action-btn" id="btn-invert-curve">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+                  Invertir
+                </button>
+                <button class="btn btn-secondary curves-action-btn" id="btn-rand-curve">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/></svg>
+                  Random
+                </button>
+                <button class="btn btn-primary curves-action-btn" id="btn-apply-curve">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                  Aplicar
+                </button>
+              </div>
+            </div>
+            <div class="curves-right">
+              <div class="preset-search-bar">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="text" id="preset-search" placeholder="Buscar presets..." autocomplete="off">
+              </div>
+              <div class="preset-cat-tabs">
+                <button class="cat-tab-btn active" data-cat="all">Todo</button>
+                <button class="cat-tab-btn" data-cat="ease">Suave</button>
+                <button class="cat-tab-btn" data-cat="power">Fuerza</button>
+                <button class="cat-tab-btn" data-cat="back">Atrás</button>
+                <button class="cat-tab-btn" data-cat="cinematic">Cine</button>
+              </div>
+              <div class="presets-grid" id="presets-grid"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ══ MODULE 2: SmoothTools ══ -->
+        <div class="demo-module" id="mod-tools">
+          <!-- Sub-nav: Mis Scripts / Herramientas -->
+          <nav class="tools-subnav">
+            <button class="tools-subnav-btn active" data-tools-tab="scripts">Mis Scripts</button>
+            <button class="tools-subnav-btn" data-tools-tab="quick">Herramientas</button>
+          </nav>
+
+          <!-- Scripts Page -->
+          <div class="tools-page active" id="tools-page-scripts">
+            <div class="scr-search-area">
+              <div class="scr-search-box">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="opacity:.45;flex-shrink:0;margin-right:6px"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="text" class="scr-search-input" id="scr-search" placeholder="Buscar script..." autocomplete="off">
+              </div>
+            </div>
+            <div class="scr-tabs">
+              <div class="scr-tab active" data-scr-filter="all">TODO</div>
+              <div class="scr-tab" data-scr-filter="favorites">FAVORITOS</div>
+              <div class="scr-tab" data-scr-filter="animation">ANIMACIÓN</div>
+              <div class="scr-tab" data-scr-filter="cameras">CÁMARAS</div>
+              <div class="scr-tab" data-scr-filter="layers">CAPAS</div>
+              <div class="scr-tab" data-scr-filter="utilities">UTILIDADES</div>
+            </div>
+            <div class="scr-content">
+              <div id="scr-gridView"></div>
+            </div>
+            <div class="scr-footer">
+              <div class="scr-footer-left">
+                <div class="scr-btn-icon" id="scr-btnFav" title="Favoritos">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+              </div>
+              <div class="scr-pagination">
+                <div class="scr-page-arrow">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+                </div>
+                <span id="scr-page-label">1 DE 1</span>
+                <div class="scr-page-arrow">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                </div>
+              </div>
+              <div class="scr-footer-right">
+                <button class="scr-btn-execute" id="scr-btnExecute">EJECUTAR</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Tools Page -->
+          <div class="tools-page" id="tools-page-quick">
+            <div class="tools-quick-scroll">
+
+              <div class="tool-card">
+                <h4>Copiar y pegar imagen</h4>
+                <p>Copia el frame actual al portapapeles o pega una imagen como capa.</p>
+                <div class="tool-btn-row">
+                  <button class="btn btn-secondary" onclick="demoToast('Frame copiado al portapapeles ✓')">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right:6px"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                    Copiar frame
+                  </button>
+                  <button class="btn btn-secondary" onclick="demoToast('Imagen pegada como capa ✓')">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right:6px"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    Pegar imagen
+                  </button>
+                </div>
+              </div>
+
+              <div class="tool-card">
+                <h4>Renombrar capas en lote</h4>
+                <p>Aplica a las capas seleccionadas de abajo.</p>
+                <div class="tools-grid-2">
+                  <div class="tool-field"><label>Buscar</label><input type="text" id="tk-find" class="tk-input" placeholder="texto a buscar"></div>
+                  <div class="tool-field"><label>Reemplazar</label><input type="text" id="tk-replace" class="tk-input" placeholder="nuevo texto"></div>
+                  <div class="tool-field"><label>Prefijo</label><input type="text" id="tk-prefix" class="tk-input" placeholder="ej. BG_"></div>
+                  <div class="tool-field"><label>Sufijo</label><input type="text" id="tk-suffix" class="tk-input" placeholder="ej. _v2"></div>
+                </div>
+                <label class="tool-check"><input type="checkbox" id="tk-number"> Numerar (01, 02, 03...)</label>
+                <button class="btn btn-primary" style="width:100%;margin-top:10px;" onclick="applyRename()">Renombrar selección</button>
+              </div>
+
+              <div class="tool-card">
+                <h4>Capas simuladas (selección)</h4>
+                <div id="tool-layers" class="tool-layers-list"></div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- ══ MODULE 3: SmoothComp ══ -->
+        <div class="demo-module" id="mod-comp">
+          <div class="comp-layout">
+            <div class="comp-toolbar">
+              <div class="comp-search-box">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="text" id="comp-search" class="comp-search-input" placeholder="Filtrar capas...">
+              </div>
+              <button class="btn btn-secondary small-btn" onclick="refreshComp()">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+              </button>
+            </div>
+            <div class="comp-filters" id="comp-filters">
+              <button class="comp-chip active" data-filter="all">Todo</button>
+              <button class="comp-chip" data-filter="null">Nulls</button>
+              <button class="comp-chip" data-filter="solid">Solids</button>
+              <button class="comp-chip" data-filter="text">Texto</button>
+              <button class="comp-chip" data-filter="shape">Shapes</button>
+              <button class="comp-chip" data-filter="footage">Footage</button>
+            </div>
+            <div class="comp-list" id="comp-list"></div>
+            <div class="comp-actions">
+              <button class="btn btn-secondary" onclick="autoLabel()">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right:6px"><circle cx="13.5" cy="6.5" r="2.5"/><circle cx="6.5" cy="12" r="2.5"/><circle cx="13.5" cy="17.5" r="2.5"/><circle cx="19" cy="12" r="2.5"/></svg>
+                Colorear por tipo
+              </button>
+              <button class="btn btn-secondary" onclick="demoToast('Snapshot guardado ✓')">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right:6px"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                Snapshot del comp
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ══ MODULE 4: SmoothFX ══ -->
+        <div class="demo-module" id="mod-fx">
+          <div class="fx-layout">
+            <div class="fx-left">
+              <div class="tool-card">
+                <h4>Camera Shake</h4>
+                <p>Crea un nulo 2D con shake y enlaza capas seleccionadas.</p>
+                <div class="tools-grid-2">
+                  <div class="tool-field"><label>Intensidad</label><input type="number" class="tk-input" id="fx-shake-amount" value="20" min="0" max="100"></div>
+                  <div class="tool-field"><label>Frecuencia</label><input type="number" class="tk-input" id="fx-shake-freq" value="3" min="0" max="20" step="0.5"></div>
+                </div>
+                <button class="btn btn-primary" style="width:100%;margin-top:10px;" onclick="applyShake()">Crear Camera Shake</button>
+              </div>
+              <div class="tool-card">
+                <h4>Wiggle</h4>
+                <p>Aplica wiggle a la propiedad seleccionada.</p>
+                <div class="tools-grid-2">
+                  <div class="tool-field"><label>Cantidad</label><input type="number" class="tk-input" id="fx-wiggle-amount" value="30" min="0"></div>
+                  <div class="tool-field"><label>Frecuencia</label><input type="number" class="tk-input" id="fx-wiggle-freq" value="2" min="0" step="0.5"></div>
+                </div>
+                <button class="btn btn-primary" style="width:100%;margin-top:10px;" onclick="applyWiggle()">Aplicar Wiggle</button>
+              </div>
+              <div class="tool-card">
+                <h4>Loop</h4>
+                <p>Cicla los keyframes de la propiedad seleccionada.</p>
+                <div class="tool-btn-row">
+                  <button class="btn btn-secondary" onclick="applyLoop('cycle')">Cycle</button>
+                  <button class="btn btn-secondary" onclick="applyLoop('pingpong')">Ping-pong</button>
+                  <button class="btn btn-secondary" onclick="applyLoop('continue')">Continue</button>
+                </div>
+              </div>
+              <div class="tool-card">
+                <h4>Fundido (Fade)</h4>
+                <p>Keyframes de opacidad en entrada/salida de capa.</p>
+                <div class="tools-grid-2">
+                  <div class="tool-field"><label>Entrada (frames)</label><input type="number" class="tk-input" id="fx-fade-in" value="12" min="0"></div>
+                  <div class="tool-field"><label>Salida (frames)</label><input type="number" class="tk-input" id="fx-fade-out" value="12" min="0"></div>
+                </div>
+                <button class="btn btn-primary" style="width:100%;margin-top:10px;" onclick="applyFade()">Aplicar Fade</button>
+              </div>
+            </div>
+            <div class="fx-preview-panel glass-card">
+              <div class="fx-preview-header">
+                <span>Preview</span>
+                <div class="fx-preview-tag" id="fx-active-tag">—</div>
+              </div>
+              <div class="fx-stage" id="fx-stage">
+                <div class="fx-object" id="fx-object">
+                  <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--ec-cyan)" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg>
+                </div>
+              </div>
+              <div class="fx-code-display" id="fx-code">// Los efectos se aplican como expresiones en After Effects</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ══ MODULE 5: SmoothColor ══ -->
+        <div class="demo-module" id="mod-color">
+          <div class="color-layout">
+            <div class="tool-card color-picker-card">
+              <h4>Color</h4>
+              <p>Elige un color y aplícalo.</p>
+              <div class="color-picker-row">
+                <input type="color" id="col-picker" value="#3b82f6" class="col-picker-input">
+                <input type="text" id="col-hex-input" class="tk-input" value="#3b82f6" maxlength="7">
+              </div>
+              <div class="col-palette-head">
+                <span class="palette-label">Mis colores</span>
+                <button class="btn btn-secondary small-btn" onclick="addSwatch()">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-right:4px"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                  Añadir
+                </button>
+              </div>
+              <div class="col-swatches" id="col-swatches"></div>
+            </div>
+            <div class="color-preview-panel">
+              <div class="tool-card">
+                <h4>Acciones</h4>
+                <button class="btn btn-primary" style="width:100%;" onclick="createSolid()">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right:8px"><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
+                  Crear sólido con el color
+                </button>
+                <button class="btn btn-secondary" style="width:100%;margin-top:8px;" onclick="applyFill()">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right:8px"><path d="M22 12H2"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>
+                  Fill a selección
+                </button>
+                <button class="btn btn-secondary" style="width:100%;margin-top:8px;" onclick="createControl()">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right:8px"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                  Control de color
+                </button>
+              </div>
+              <div class="color-solid-preview" id="color-solid-preview">
+                <div class="solid-layer" id="solid-layer"></div>
+                <span class="solid-label" id="solid-label">Vista previa del sólido</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end plugin-demo-wrapper -->
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" class="cta-section section-padding text-center">
+    <div class="cta-glow"></div>
+    <div class="container">
+      <div class="cta-box glass-card reveal">
+        <h2 class="section-title">Llevá tus animaciones al siguiente nivel</h2>
+        <p class="section-desc">Ya lo probaste. Ahora imagínalo integrado en tu After Effects, en cada proyecto.</p>
+        <div class="cta-tag-list">
+          <span class="cta-tag">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Pago único
+          </span>
+          <span class="cta-tag">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            After Effects 2022+
+          </span>
+          <span class="cta-tag">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Windows
+          </span>
+          <span class="cta-tag" style="color:var(--ec-text-secondary); background:rgba(255,255,255,0.05); border-color:rgba(255,255,255,0.1);">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            MacOS (próximamente)
+          </span>
+          <span class="cta-tag">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            Soporte incluido
+          </span>
+        </div>
+        <div class="cta-buttons mt-medium">
+          <a href="#" id="buy-btn" class="btn btn-primary btn-lg pulse">Adquirir SmoothMotion v3.0</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <div class="logo"><span class="logo-smooth">Smooth</span><span class="logo-motion">Motion</span></div>
+          <p class="footer-desc">El plugin más completo para Motion Graphics en After Effects.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Producto</h4>
+          <a href="#modules">Características</a>
+          <a href="#demo">Demo en Vivo</a>
+        </div>
+        <div class="footer-links">
+          <h4>Soporte</h4>
+          <a href="#">Contacto</a>
+          <a href="#">Discord</a>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 SmoothMotion. Todos los derechos reservados.</p></div>
+    </div>
+  </footer>
+
+  <div id="demo-toast" class="demo-toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
